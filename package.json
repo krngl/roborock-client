@@ -1,0 +1,40 @@
+{
+  "name": "@krngl/roborock-client",
+  "version": "0.0.0",
+  "main": "./build/src",
+  "types": "./build/src/index.d.ts",
+  "repository": "git@github.com:krngl/roborock-client.git",
+  "author": "krngl <mail@krngl.dev>",
+  "license": "AGPL-3.0-or-later",
+  "files": [
+    "package.json",
+    "build/src/**"
+  ],
+  "dependencies": {
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.5",
+    "@jest/globals": "30.5.2",
+    "@tsconfig/node26": "26.0.2",
+    "@types/jest": "30.0.0",
+    "@types/node": "26.6.6",
+    "jest": "30.5.2",
+    "rimraf": "6.1.4",
+    "ts-jest": "29.4.15",
+    "ts-node": "10.9.2",
+    "typescript": "6.0.3"
+  },
+  "scripts": {
+    "build": "rimraf build && tsc -p .",
+    "watch": "tsc -p . --watch",
+    "test": "jest",
+    "coverage": "jest --coverage",
+    "lint": "biome check"
+  },
+  "packageManager": "yarn@4.12.0",
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  }
+}

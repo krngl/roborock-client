@@ -1,0 +1,42 @@
+{
+  "localKey": "abcdefghijklmnop",
+  "encodeTimestamp": {
+    "0": "00000000",
+    "1": "00010000",
+    "305419896": "67482315",
+    "1764528000": "f8c09268"
+  },
+  "v10Hello": {
+    "seq": 1,
+    "random": 20001,
+    "timestamp": 1764528000,
+    "protocol": 0,
+    "hex": "00000015312e300000000100004e21692c8f8000006737a133"
+  },
+  "v10Request": {
+    "seq": 7,
+    "random": 4242,
+    "timestamp": 1764528000,
+    "protocol": 4,
+    "payload": "{\"dps\":{\"101\":\"{\\\"id\\\":12345,\\\"method\\\":\\\"get_status\\\",\\\"params\\\":[]}\"},\"t\":1764528000}",
+    "hex": "00000077312e300000000700001092692c8f8000040060365705bcd1b0f6c68f0b813dd7b3fec74806d32bf624ce118895dfd875edd73704c8f2ba3c43170fa1f4472365bd35b23ad05cf039882c8d6cb04cb41b71fe6cabbf5eac842d86ae12e40540c42b0054cbf4daf5666c78e19085d6e6f9d2bc5832b48bbb"
+  },
+  "l01Request": {
+    "connectNonce": 20001,
+    "ackNonce": 30002,
+    "seq": 7,
+    "random": 4242,
+    "timestamp": 1764528000,
+    "protocol": 4,
+    "payload": "{\"dps\":{\"101\":\"{\\\"id\\\":12345,\\\"method\\\":\\\"get_status\\\",\\\"params\\\":[]}\"},\"t\":1764528000}",
+    "hex": "0000007e4c30310000000700001092692c8f8000040067154434d97f1622191592ed1852d92662f0cda76ac2d9b219fa3e78c67b61e4a0cdeaa197a211fb4e96c97ce7b25042ec08ab277e6eb17f3317a86ccbcf42e445a5fb129fa0a8691470cff59b956156d6eb4cbd8b0cde712a3ca8636021b273aebf634aa9ee312db363fd2c"
+  },
+  "l01Hello": {
+    "connectNonce": 20001,
+    "seq": 1,
+    "random": 20001,
+    "timestamp": 1764528000,
+    "protocol": 0,
+    "hex": "000000154c30310000000100004e21692c8f8000006e63df8f"
+  }
+}
