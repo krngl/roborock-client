@@ -34,7 +34,8 @@ export interface EncryptionContext {
   ackNonce?: number;
 }
 
-const SALT = 'TXdfu$jyZ#TZHsg4';
+// https://github.com/Python-roborock/python-roborock/blob/v7.38.0/roborock/protocol.py#L35
+const PROTOCOL_SALT = 'TXdfu$jyZ#TZHsg4';
 const HEADER_LENGTH = 17;
 const GCM_TAG_LENGTH = 16;
 const TIMESTAMP_ORDER = [5, 6, 3, 7, 1, 2, 0, 4];
@@ -50,7 +51,7 @@ const uint32 = (value: number): Buffer => {
   return buffer;
 };
 
-const deriveKeyMaterial = (localKey: string, timestamp: number) => encodeTimestamp(timestamp) + localKey + SALT;
+const deriveKeyMaterial = (localKey: string, timestamp: number) => encodeTimestamp(timestamp) + localKey + PROTOCOL_SALT;
 
 const v1Key = (localKey: string, timestamp: number) => createHash('md5').update(deriveKeyMaterial(localKey, timestamp)).digest();
 
